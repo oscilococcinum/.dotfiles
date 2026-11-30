@@ -1,4 +1,3 @@
-flake.lock
 config/nvim/lazy-lock.json
 config/pulse
 config/pavucontrol.ini
@@ -39,3 +38,4 @@ config/chromium
 /flake.lock
 /config/FreeCAD
 /config/inkscape
+/config/protonfixes
