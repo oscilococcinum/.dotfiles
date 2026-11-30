@@ -23,6 +23,7 @@
   environment.systemPackages =
     with pkgs;
     [
+      ncdu
       git
       lazygit
       yazi
@@ -57,6 +58,7 @@
       mmex
       inputs.zen-browser-nix.packages.${system}.zen-beta-appimage
       inputs.freecad-nix.packages.${system}.freecad-appimage
+      inputs.solidcraft-nix.packages.${system}.solidcraft-appimage
     ]
     ++ [
       #inputs.zen-browser-nix.packages.${system}.zen-beta-appimage

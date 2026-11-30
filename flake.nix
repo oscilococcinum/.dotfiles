@@ -4,6 +4,7 @@
     nixvim-module.url = "github:oscilococcinum/nixvim";
     freecad-nix.url = "github:oscilococcinum/freecad-nix";
     zen-browser-nix.url = "github:oscilococcinum/zen-browser-nix";
+    solidcraft-nix.url = "github:oscilococcinum/solidcraft-nix";
   };
 
   outputs =
@@ -26,9 +27,10 @@
             ./users.nix
             ./machine-specific.nix
             ./ollama.nix
+            ./gpu.nix
           ];
         };
-        oscilo = nixpkgs.lib.nixosSystem {
+        oscilo-envy = nixpkgs.lib.nixosSystem {
           system = "x86_64-linux";
           specialArgs = { inherit inputs; };
           modules = [
