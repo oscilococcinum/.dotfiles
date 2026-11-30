@@ -1,2 +1,3 @@
 nixos-rebuild switch --flake --impure <flake.nix folder> --> switch for first run
 nixos-generate-config --> generates /etc/nixos/hardware-configuration.nix
+sudo nix-env --delete-generations old --profile /nix/var/nix/profiles/system --> deletes old nix profiles
