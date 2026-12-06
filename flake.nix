@@ -1,6 +1,6 @@
 {
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     nixvim-module.url = "github:oscilococcinum/nixvim";
     freecad-nix.url = "github:oscilococcinum/freecad-nix";
     zen-browser-nix.url = "github:oscilococcinum/zen-browser-nix";
