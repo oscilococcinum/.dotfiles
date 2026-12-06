@@ -35,7 +35,6 @@ config/Jackify
 config/jackify
 config/FreeCAD
 config/chromium
-/flake.lock
 /config/FreeCAD
 /config/inkscape
 /config/protonfixes

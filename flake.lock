@@ -1,0 +1,316 @@
+{
+  "nodes": {
+    "appimage-file": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-UmZAPUMsu4g57/GVkltHvC+He92a9bMJQ6dxSWJNqkw=",
+        "type": "file",
+        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.57.0/solidcraft-0.57.0-linux-aarch64.AppImage"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.57.0/solidcraft-0.57.0-linux-aarch64.AppImage"
+      }
+    },
+    "appimage-file-beta": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-mYbhkEIeoI12eB7efGgshYZv25mafhE+G+QEFroNw6s=",
+        "type": "file",
+        "url": "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen-x86_64.AppImage"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen-x86_64.AppImage"
+      }
+    },
+    "appimage-file-stable": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-HtQtNlaa53QxK025VQw+XEMviRRNiKGSal75Q6lWHTg=",
+        "type": "file",
+        "url": "https://github.com/FreeCAD/FreeCAD/releases/download/1.1.3/FreeCAD_1.1.3-Linux-x86_64-py311.AppImage"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/FreeCAD/FreeCAD/releases/download/1.1.3/FreeCAD_1.1.3-Linux-x86_64-py311.AppImage"
+      }
+    },
+    "appimage-file-weekly": {
+      "flake": false,
+      "locked": {
+        "narHash": "sha256-p4D8Ln6ZO0zBDDQ3bMrxJe53rN9eEVDKEVDBQG0ncbI=",
+        "type": "file",
+        "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.11.11/FreeCAD_weekly-2026.11.11-Linux-x86_64.AppImage"
+      },
+      "original": {
+        "type": "file",
+        "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.11.11/FreeCAD_weekly-2026.11.11-Linux-x86_64.AppImage"
+      }
+    },
+    "flake-parts": {
+      "inputs": {
+        "nixpkgs-lib": "nixpkgs-lib"
+      },
+      "locked": {
+        "lastModified": 1796169493,
+        "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "flake-parts_2": {
+      "inputs": {
+        "nixpkgs-lib": [
+          "nixvim-module",
+          "nixvim",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1793576659,
+        "narHash": "sha256-V1h85lUaJBQoHFrB2vpXZOE0Ju1MYSnIpsehoVZYlDo=",
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "rev": "ea2630b7470978622c7689a1ff75d2b389175399",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hercules-ci",
+        "repo": "flake-parts",
+        "type": "github"
+      }
+    },
+    "freecad-nix": {
+      "inputs": {
+        "appimage-file-stable": "appimage-file-stable",
+        "appimage-file-weekly": "appimage-file-weekly",
+        "nixpkgs": "nixpkgs"
+      },
+      "locked": {
+        "lastModified": 1794738502,
+        "narHash": "sha256-y/azHG4J5EA2XVW0uQ8FzWW8xEDEdCaE2d9oaLZb2BY=",
+        "owner": "oscilococcinum",
+        "repo": "freecad-nix",
+        "rev": "e6b02e4570cf74377500963865e102b27f804a5e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oscilococcinum",
+        "repo": "freecad-nix",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1790450978,
+        "narHash": "sha256-/eLCD/X9kaWJqPR47+fDozEC87Hjmm3i8gJbYmDAD7g=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "5e2305d577ca00acbba631b05cb1094d172b29f3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-26.05",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs-lib": {
+      "locked": {
+        "lastModified": 1795928076,
+        "narHash": "sha256-2/n+aJ69nHqhMh3//zNOzohEu5bI29vtIhtXQ6Cns3M=",
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "rev": "052e13f3a0d2defdd6ac5024c21fc127d1da09ee",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nixpkgs.lib",
+        "type": "github"
+      }
+    },
+    "nixpkgs_2": {
+      "locked": {
+        "lastModified": 1796288735,
+        "narHash": "sha256-T8KUB70oTLD9fjeCP0yS2gNVD4FiVTParnFUtZy42oI=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "dd3cfcafd3168dacca0c76edcb40f60247041ade",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-26.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_3": {
+      "locked": {
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_4": {
+      "locked": {
+        "lastModified": 1796288735,
+        "narHash": "sha256-T8KUB70oTLD9fjeCP0yS2gNVD4FiVTParnFUtZy42oI=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "dd3cfcafd3168dacca0c76edcb40f60247041ade",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-26.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_5": {
+      "locked": {
+        "lastModified": 1796288735,
+        "narHash": "sha256-T8KUB70oTLD9fjeCP0yS2gNVD4FiVTParnFUtZy42oI=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "dd3cfcafd3168dacca0c76edcb40f60247041ade",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-26.11",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixvim": {
+      "inputs": {
+        "flake-parts": "flake-parts_2",
+        "nixpkgs": [
+          "nixvim-module",
+          "nixpkgs"
+        ],
+        "systems": "systems"
+      },
+      "locked": {
+        "lastModified": 1796442931,
+        "narHash": "sha256-TqEYVphr9p7RNjDvKvQvd3O+Us1c2eGW1eFLfx7zp/0=",
+        "owner": "nix-community",
+        "repo": "nixvim",
+        "rev": "070b345db450ac19f7da2c2782c4af59740d5872",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "nixvim",
+        "type": "github"
+      }
+    },
+    "nixvim-module": {
+      "inputs": {
+        "flake-parts": "flake-parts",
+        "nixpkgs": "nixpkgs_3",
+        "nixvim": "nixvim"
+      },
+      "locked": {
+        "lastModified": 1789895937,
+        "narHash": "sha256-eUb4QbcyTldcJLj4XkYn2kaztEixVa+pyY7YshUYQg0=",
+        "owner": "oscilococcinum",
+        "repo": "nixvim",
+        "rev": "5a9fa544aa932be03e5a3099afefa3a80072f667",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oscilococcinum",
+        "repo": "nixvim",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "freecad-nix": "freecad-nix",
+        "nixpkgs": "nixpkgs_2",
+        "nixvim-module": "nixvim-module",
+        "solidcraft-nix": "solidcraft-nix",
+        "zen-browser-nix": "zen-browser-nix"
+      }
+    },
+    "solidcraft-nix": {
+      "inputs": {
+        "appimage-file": "appimage-file",
+        "nixpkgs": "nixpkgs_4"
+      },
+      "locked": {
+        "lastModified": 1796581126,
+        "narHash": "sha256-iHg6sFcdjgWyHlvB0Xz1Z5zc9/3cqyBMH7cqiDaZfqY=",
+        "owner": "oscilococcinum",
+        "repo": "solidcraft-nix",
+        "rev": "128a3511c08c6d5dbbead87c68d18f3ab4b2b0b7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oscilococcinum",
+        "repo": "solidcraft-nix",
+        "type": "github"
+      }
+    },
+    "systems": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1791244623,
+        "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
+        "owner": "nix-systems",
+        "repo": "default",
+        "rev": "d36eeed142f88b5a636f2e3856a53c61654cf29b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-systems",
+        "ref": "future-26.11",
+        "repo": "default",
+        "type": "github"
+      }
+    },
+    "zen-browser-nix": {
+      "inputs": {
+        "appimage-file-beta": "appimage-file-beta",
+        "nixpkgs": "nixpkgs_5"
+      },
+      "locked": {
+        "lastModified": 1796581273,
+        "narHash": "sha256-J32Rq3ikVuvLboNf033Sawaq2J7kqIA8xWrAa6ybD8w=",
+        "owner": "oscilococcinum",
+        "repo": "zen-browser-nix",
+        "rev": "a4f59a6e64001eb140365e57796a5a3f0bb5ae23",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oscilococcinum",
+        "repo": "zen-browser-nix",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
