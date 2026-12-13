@@ -38,3 +38,6 @@ config/chromium
 /config/FreeCAD
 /config/inkscape
 /config/protonfixes
+/config/Code/User
+/config/btop
+/config/opencode/service.json
