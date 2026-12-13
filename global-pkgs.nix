@@ -20,50 +20,39 @@
 
   nixpkgs.config.allowUnfree = true;
   nixpkgs.config.allowBroken = true;
-  environment.systemPackages =
-    with pkgs;
-    [
-      ncdu
-      git
-      lazygit
-      yazi
-      vesktop
-      prusa-slicer
-      p7zip
-      spacenavd
-      paraview
-      mpi
-      elmerfem
-      kdePackages.kdenlive
-      grim # screenshot functionality
-      (flameshot.override { enableWlrSupport = true; })
-      wl-clipboard # wl-copy and wl-paste for copy/paste from stdin / stdout
-      cliphist
-      clipman
-      mako # notification system developed by swaywm maintainer
-      bemenu
-      waybar
-      swaybg
-      pavucontrol
-      kitty
-      usbutils
-      wget
-      vlc
-      htop
-      glaxnimate
-      nextcloud-client
-      ripgrep
-      fzf
-      killall
-      mmex
-      inputs.zen-browser-nix.packages.${system}.zen-beta-appimage
-      inputs.freecad-nix.packages.${system}.freecad-appimage
-      inputs.solidcraft-nix.packages.${system}.solidcraft-appimage
-    ]
-    ++ [
-      #inputs.zen-browser-nix.packages.${system}.zen-beta-appimage
-      #inputs.freecad-nix.packages.${system}.freecad-appimage
-    ];
+  environment.systemPackages = with pkgs; [
+    ncdu
+    git
+    lazygit
+    vesktop
+    prusa-slicer
+    p7zip
+    spacenavd
+    grim # screenshot functionality
+    (flameshot.override { enableWlrSupport = true; })
+    wl-clipboard # wl-copy and wl-paste for copy/paste from stdin / stdout
+    cliphist
+    clipman
+    mako # notification system developed by swaywm maintainer
+    bemenu
+    waybar
+    swaybg
+    pavucontrol
+    kitty
+    usbutils
+    wget
+    vlc
+    btop
+    glaxnimate
+    nextcloud-client
+    ripgrep
+    fzf
+    killall
+    mmex
+    inputs.zen-browser-nix.packages.${system}.zen-beta-appimage
+    inputs.solidcraft-nix.packages.${system}.solidcraft-appimage
+    inputs.fieldcraft-nix.packages.${system}.fieldcraft-appimage
+  ];
 
   # Enable the gnome-keyring secrets vault.
   # Will be exposed through DBus to programs willing to store secrets.
