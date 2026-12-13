@@ -1,10 +1,13 @@
 {
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
+    nixpkgs-ollama.url = "github:NixOS/nixpkgs/d3d550465a802ddf2b705591c5bbf4d291dbaee3";
     nixvim-module.url = "github:oscilococcinum/nixvim";
     freecad-nix.url = "github:oscilococcinum/freecad-nix";
     zen-browser-nix.url = "github:oscilococcinum/zen-browser-nix";
     solidcraft-nix.url = "github:oscilococcinum/solidcraft-nix";
+    fieldcraft-nix.url = "github:oscilococcinum/fieldcraft-nix";
+    openhantek-nix.url = "github:oscilococcinum/openhantek6022-nix";
   };
 
   outputs =

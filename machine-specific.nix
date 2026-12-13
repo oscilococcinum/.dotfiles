@@ -1,16 +1,16 @@
-{ config, pkgs, ... }:
-let
-  openhantek-nix = (builtins.getFlake "github:oscilococcinum/openhantek6022-nix").packages.x86_64-linux;
-in {
-  networking.hostName = "oscilo";
+{ pkgs, inputs, ... }:
+{
+  networking.hostName = "oscilo-envy";
 
   hardware.bluetooth.enable = true; # enables support for Bluetooth
   hardware.bluetooth.powerOnBoot = true; # powers up the default Bluetooth controller on boot
 
   environment.systemPackages = with pkgs; [
-    openhantek-nix.openhantek6022
+    inputs.openhantek-nix.packages.${system}.opemhantek6022
     bluetuith
   ];
 
-  services.udev.packages = [ openhantek-nix.openhantek6022 ];
+  services.udev.packages = with pkgs; [
+    inputs.openhantek-nix.packages.${system}.opemhantek6022
+  ];
 }
